@@ -5,7 +5,7 @@ Segmentation-guided Contrastive Learning of Representations (SegCLR) is a method
 ## SegCLR code release and demo notebooks
 
 Open-source release of [SegCLR code](https://github.com/google-research/connectomics/tree/main/connectomics/segclr) to the connectomics repo is in progress. Colab notebooks demonstrating how to use the code are available here:
-* [Access SegCLR embeddings](https://colab.research.google.com/gist/chinasaur/63f15b3f37b35b5bb27de31ba0a0087f) from public CSV ZIP releases h01 (human cortex) and MICrONS (mouse cortex)
-* [Run a pretrained SegCLR subcompartment classifier](https://colab.research.google.com/gist/chinasaur/d572ff0b7b36636e7b4d8716219064e5)
+* [Access SegCLR embeddings](https://colab.research.google.com/gist/chinasaur/63f15b3f37b35b5bb27de31ba0a0087f) from public CSV ZIP releases for h01 (human cortex) and MICrONS (mouse cortex). This notebook shows how to read the data remotely and parse it. It also demonstrates how to run dimensionality reduction to inspect embedding clusters (as in paper figure 4).
+* [Run a pretrained SegCLR subcompartment classifier](https://colab.research.google.com/gist/chinasaur/d572ff0b7b36636e7b4d8716219064e5). This notebook shows how to load a pretrained subcompartment classifier model and run it on embeddings for a test cell (as in paper figure 2).
 
 Further demo notebooks will be provided as the code is released.
