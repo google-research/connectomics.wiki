@@ -55,6 +55,8 @@ Additionally, the training pipeline uses an input table of positive pair coordin
 * MICrONS: `gs://iarpa_microns/minnie/minnie65/embeddings_m343/training_data/positive_pairs/minnie65_v343_skip200.tfrecord-*-of-01000`
 
 ### Classification model training data and pretrained models
+See the demo notebooks for how to [load and run pretrained classifiers](https://colab.research.google.com/gist/chinasaur/d572ff0b7b36636e7b4d8716219064e5) or [train new classifiers](https://colab.research.google.com/gist/chinasaur/47b631677d099fa8059a7ce7c323222b) on top of SegCLR embeddings.
+
 The ground truth data used to train subcompartment or cell type classification models on top of SegCLR embeddings are provided here:
 * H01: `gs://h01-release/data/20230118/training_data/`
 * MICrONS: `gs://iarpa_microns/minnie/minnie65/embedding_classification/training_data/`
