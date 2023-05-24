@@ -38,7 +38,7 @@ The precomputed embeddings are available in CSV format stored as sharded ZIP arc
 
 ### Pretrained embedding models
 See the [demo notebook](https://colab.research.google.com/gist/chinasaur/531fcf0416ef3db474a24d0daf6d3b6f/segclr-run-embedding-model-via-tensorstore.ipynb) for examples of how to load pretrained embedding models and run them on arbitrary data cutouts. The model checkpoints are stored:
-* H01: `gs:h01-release/data/20230118/models/segclr-355200/`
+* H01: `gs://h01-release/data/20230118/models/segclr-355200/`
 * MICrONS: `Add link`
 
 Pretrained model checkpoints can also be used as a starting point for fine-tuning of an embedding model on new data. This can be faster and less resource intensive than training an embedding model from scratch (paper supplemental figure 2).
