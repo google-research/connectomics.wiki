@@ -20,7 +20,7 @@ All results and training data for the SegCLR paper are released on Google Cloud 
 * For the H01 human temporal cortex dataset: `gs://h01-release/data/20230118/` ([console](https://console.cloud.google.com/storage/browser/h01-release/data/20230118))
 * For the MICrONS mouse visual cortex dataset: `gs://iarpa_microns/minnie/minnie65/` ([console](https://console.cloud.google.com/storage/browser/iarpa_microns/minnie/minnie65))
 
-To access Cloud Storage, you may use the console links above or the `gsutil` [command-line program](https://cloud.google.com/storage/docs/gsutil), or see below for Colab notebooks demonstrating programmatic access via Python.
+To access Cloud Storage, you may use the console links above or the `gsutil` [command-line program](https://cloud.google.com/storage/docs/gsutil), or refer to the Colab demo notebooks for programmatic access via Python.
 
 ### Precomputed embeddings
 We provide precomputed SegCLR embeddings:
