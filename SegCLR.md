@@ -27,7 +27,7 @@ We provide precomputed SegCLR embeddings:
 * For H01 (3.9 B embeddings total): [explore in Neuroglancer](https://neuroglancer-demo.appspot.com/#!gs://h01-release/assets/neuroglancer_states/20230118/segclr_v2.json).
 * For MICrONS (4.2 B embeddings total): [explore in Neuroglancer](https://neuroglancer-demo.appspot.com/#!gs://iarpa_microns/minnie/minnie65/embeddings_m343/segclr_v2.json).
 
-The precomputed embeddings are available in CSV format stored as sharded ZIP archives. See the [demo notebook](https://colab.research.google.com/gist/chinasaur/63f15b3f37b35b5bb27de31ba0a0087f) for examples of how to read the data from Python:
+The precomputed embeddings are available in CSV format stored as sharded ZIP archives. See the [demo notebook](https://colab.research.google.com/gist/chinasaur/63f15b3f37b35b5bb27de31ba0a0087f) for examples of how to read the data from Python. The data are available here:
 * H01:
   * Unaggregated embeddings: `gs://h01-release/data/20230118/c3/embeddings/segclr_nm_coord_csvzips/`
   * Aggregated: `Add links`
