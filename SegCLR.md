@@ -47,8 +47,8 @@ Pretrained model checkpoints can also be used as a starting point for fine-tunin
 See the [demo notebook](https://colab.research.google.com/gist/chinasaur/d7139adf9fbb8df3f55a00afde2c32fe/segclr-embedding-training.ipynb) for examples of how to run a training loop.
 
 The SegCLR embedding models were trained using the publicly released H01 and MICrONS EM datasets and segmentations:
-* H01: `Add link`
-* MICrONS: `Add link`
+* [H01](https://h01-release.storage.googleapis.com/landing.html) ([Neuroglancer](http://h01-dot-neuroglancer-demo.appspot.com/#!gs://h01-release/assets/neuroglancer_states/20210729/c3_library.json))
+* [MICrONS](https://www.microns-explorer.org/cortical-mm3) ([Neuroglancer](https://ngl.microns-explorer.org/#!gs://microns-static-links/mm3/explore.json))
 
 Additionally, the training pipeline uses an input table of positive pair coordinates derived from skeletonized segmentations:
 * H01: `gs://h01-release/data/20230118/training_data/c3_positive_pairs/goog14c3_max200000_skip50.tfrecord-*-of-01000`
