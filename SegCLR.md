@@ -57,18 +57,19 @@ Additionally, the training pipeline uses an input table of positive pair coordin
 ### Classification model training data and pretrained models
 See the demo notebooks for how to [load and run pretrained classifiers](https://colab.research.google.com/gist/chinasaur/d572ff0b7b36636e7b4d8716219064e5) or [train new classifiers](https://colab.research.google.com/gist/chinasaur/47b631677d099fa8059a7ce7c323222b) on top of SegCLR embeddings.
 
-The ground truth data used to train subcompartment or cell type classification models on top of SegCLR embeddings are provided here:
+The ground truth data used to train subcompartment or cell type classification models in the paper are provided here:
 * H01: `gs://h01-release/data/20230118/training_data/`
 * MICrONS: `gs://iarpa_microns/minnie/minnie65/embedding_classification/training_data/`
 
 For H01 training, some of the ground truth was collected on earlier cutouts of the dataset, prior to the final full aligned dataset and c3 segmentation. These earlier cutouts are provided here:
-* `gs://h01-release/data/20230118/training_data/phase1/`
-* `gs://h01-release/data/20230118/training_data/roi215/`
-* `gs://h01-release/data/20230118/training_data/roi466/`
+* `gs://h01-release/data/20230118/training_data/phase1/` [Neuroglancer[(https://neuroglancer-demo.appspot.com/#!%7B%22dimensions%22:%7B%22x%22:%5B3.2e-8%2C%22m%22%5D%2C%22y%22:%5B3.2e-8%2C%22m%22%5D%2C%22z%22:%5B3e-8%2C%22m%22%5D%7D%2C%22position%22:%5B61496.1796875%2C33930.34375%2C1079%5D%2C%22crossSectionScale%22:1%2C%22projectionScale%22:262144%2C%22layers%22:%5B%7B%22type%22:%22image%22%2C%22source%22:%22precomputed://gs://h01-release/data/20230118/training_data/phase1/32nm_raw%22%2C%22tab%22:%22source%22%2C%22name%22:%22phase1_32nm_raw%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%22precomputed://gs://h01-release/data/20230118/training_data/phase1/32nm_agglo001_seg%22%2C%22tab%22:%22source%22%2C%22segments%22:%5B%5D%2C%22name%22:%22agglo001_seg%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%22precomputed://gs://h01-release/data/20230118/training_data/phase1/32nm_proofread521_seg%22%2C%22tab%22:%22source%22%2C%22segments%22:%5B%5D%2C%22name%22:%22proofread521_seg%22%2C%22visible%22:false%7D%5D%2C%22layout%22:%224panel%22%7D)
+* `gs://h01-release/data/20230118/training_data/roi215/` [Neuroglancer](https://neuroglancer-demo.appspot.com/#!%7B%22dimensions%22:%7B%22x%22:%5B4e-9%2C%22m%22%5D%2C%22y%22:%5B4e-9%2C%22m%22%5D%2C%22z%22:%5B3e-8%2C%22m%22%5D%7D%2C%22position%22:%5B12288.5%2C12288.5%2C165.5%5D%2C%22crossSectionScale%22:1%2C%22projectionScale%22:32768%2C%22layers%22:%5B%7B%22type%22:%22image%22%2C%22source%22:%22precomputed://gs://h01-release/data/20230118/training_data/roi215/4nm_raw%22%2C%22tab%22:%22source%22%2C%22name%22:%22roi215_4nm_raw%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%22precomputed://gs://h01-release/data/20230118/training_data/roi215/seg%22%2C%22tab%22:%22source%22%2C%22segments%22:%5B%5D%2C%22name%22:%22seg%22%7D%5D%2C%22layout%22:%224panel%22%7D)
+* `gs://h01-release/data/20230118/training_data/roi466/` [Neuroglancer](https://neuroglancer-demo.appspot.com/#!%7B%22dimensions%22:%7B%22x%22:%5B4e-9%2C%22m%22%5D%2C%22y%22:%5B4e-9%2C%22m%22%5D%2C%22z%22:%5B3e-8%2C%22m%22%5D%7D%2C%22position%22:%5B28674%2C28674%2C620.5%5D%2C%22crossSectionScale%22:4%2C%22projectionScale%22:65536%2C%22layers%22:%5B%7B%22type%22:%22image%22%2C%22source%22:%22precomputed://gs://h01-release/data/20230118/training_data/roi466/4nm_raw%22%2C%22tab%22:%22source%22%2C%22name%22:%22roi466_4nm_raw%22%7D%2C%7B%22type%22:%22segmentation%22%2C%22source%22:%22precomputed://gs://h01-release/data/20230118/training_data/roi466/seg%22%2C%22tab%22:%22source%22%2C%22segments%22:%5B%5D%2C%22name%22:%22seg%22%7D%5D%2C%22layout%22:%224panel%22%7D)
 
-We also provide some pretrained classification models:
+We also provide the following pretrained classification models:
 * H01
   * Subcompartment classification trained on unaggregated embeddings: `gs://h01-release/data/20230118/models/subcompartment_4class_0um_linear_20230127/`
+  * `Add links`
 * MICrONS:
   * Subcompartment classification trained on unaggregated embeddings: `gs://iarpa_microns/minnie/minnie65/embedding_classification/models/subcompartment_0um_BERT_SNGP_20220819/`
   * Subcompartment classification trained on 10 um aggregated embeddings: `gs://iarpa_microns/minnie/minnie65/embedding_classification/models/subcompartment_10um_BERT_SNGP_20220819/`
