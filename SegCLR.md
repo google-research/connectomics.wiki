@@ -51,7 +51,7 @@ The SegCLR embedding models were trained using the publicly released H01 and MIC
 * MICrONS: `Add link`
 
 Additionally, the training pipeline uses an input table of positive pair coordinates derived from skeletonized segmentations:
-* H01: `h01-release/data/20230118/training_data/c3_positive_pairs/goog14c3_max200000_skip50.tfrecord-*-of-01000
+* H01: `gs://h01-release/data/20230118/training_data/c3_positive_pairs/goog14c3_max200000_skip50.tfrecord-*-of-01000`
 * MICrONS: `gs://iarpa_microns/minnie/minnie65/embeddings_m343/training_data/positive_pairs/minnie65_v343_skip200.tfrecord-*-of-01000`
 
 ### Classification model training data and pretrained models
