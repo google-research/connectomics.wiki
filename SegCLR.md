@@ -55,7 +55,7 @@ Additionally, the training pipeline uses an input table of positive pair coordin
 * MICrONS: `gs://iarpa_microns/minnie/minnie65/embeddings_m343/training_data/positive_pairs/minnie65_v343_skip200.tfrecord-*-of-01000`
 
 ### Classification model training data and pretrained models
-The ground truth data used to train classification models on top of SegCLR embeddings are provided here:
+The ground truth data used to train subcompartment or cell type classification models on top of SegCLR embeddings are provided here:
 * H01: `gs://h01-release/data/20230118/training_data/`
 * MICrONS: `gs://iarpa_microns/minnie/minnie65/embedding_classification/training_data/`
 
