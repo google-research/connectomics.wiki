@@ -30,7 +30,8 @@ We provide precomputed SegCLR embeddings:
 The precomputed embeddings are available in CSV format stored as sharded ZIP archives. See the [demo notebook](https://colab.research.google.com/gist/chinasaur/63f15b3f37b35b5bb27de31ba0a0087f) for examples of how to read the data from Python. The data are available here:
 * H01:
   * Unaggregated embeddings: `gs://h01-release/data/20230118/c3/embeddings/segclr_nm_coord_csvzips/`
-  * Aggregated: `Add links`
+  * Aggregated 10 um: `gs://h01-release/data/20230118/c3/embeddings/segclr_nm_coord_aggregated_10um_csvzips`
+  * Aggregated 25 um: `gs://h01-release/data/20230118/c3/embeddings/segclr_nm_coord_aggregated_25um_csvzips`
 * MICrONS:
   * Unaggregated embeddings: `gs://iarpa_microns/minnie/minnie65/embeddings_m343/segclr_nm_coord_public_offset_csvzips/`
   * Aggregated 10 um: `gs://iarpa_microns/minnie/minnie65/embeddings_m343/segclr_nm_coord_public_offset_aggregated_10um_csvzips/`
@@ -52,7 +53,9 @@ The SegCLR embedding models were trained using the publicly released H01 and MIC
 
 Additionally, the training pipeline uses an input table of positive pair coordinates derived from skeletonized segmentations:
 * H01: `gs://h01-release/data/20230118/training_data/c3_positive_pairs/goog14c3_max200000_skip50.tfrecord-*-of-01000`
-* MICrONS: `gs://iarpa_microns/minnie/minnie65/embeddings_m343/training_data/positive_pairs/minnie65_v343_skip200.tfrecord-*-of-01000`
+* MICrONS:
+  * `gs://iarpa_microns/minnie/minnie65/embeddings/training_data/positive_pairs/minnie65_v117_skip200.tfrecord-*-of-01000`
+  * `gs://iarpa_microns/minnie/minnie65/embeddings_m343/training_data/positive_pairs/minnie65_v343_skip200.tfrecord-*-of-01000`
 
 ### Classification model training data and pretrained models
 See the demo notebooks for how to [load and run pretrained classifiers](https://colab.research.google.com/gist/chinasaur/d572ff0b7b36636e7b4d8716219064e5) or [train new classifiers](https://colab.research.google.com/gist/chinasaur/47b631677d099fa8059a7ce7c323222b) on top of SegCLR embeddings.
